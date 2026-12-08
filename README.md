@@ -4,9 +4,9 @@ Calendario editorial de LinkedIn para diciembre de 2026. Programa tres publicaci
 
 ## Edición y publicación
 
-1. Abre una ficha en el calendario y selecciona **Editar publicación**. Puedes cambiar el texto, la fecha, el estado, las notas o las imágenes. Para un carrusel, selecciona las imágenes en el orden deseado. La edición se guarda en ese navegador.
-2. En **Gestionar calendario**, descarga **Exportar ediciones**. El archivo `ediciones.json` incluye cualquier imagen reemplazada. Los cambios se pueden importar en otro navegador.
-3. Para actualizar lo que ve el equipo, un colaborador con acceso de escritura puede subir ese archivo a la raíz de este repositorio con su nombre original. GitHub Pages sirve esa versión. Los navegadores que ya tienen ediciones locales conservan su copia. También pueden importar explícitamente la versión compartida para adoptarla.
+1. Selecciona **Nueva publicación** o haz clic en el número de un día para crear una ficha. En las fichas existentes puedes editar el texto, mover la fecha, reemplazar las imágenes o eliminar la publicación. **Deshacer borrado** recupera la última ficha eliminada mientras la pestaña está abierta. Para un carrusel, selecciona las imágenes en el orden deseado.
+2. Las ediciones hechas desde el enlace publicado se guardan en un calendario compartido. Cualquier persona que abra el enlace puede editarlo. La página comprueba los cambios de otros colaboradores mientras está abierta y avisa si otra persona guardó una revisión durante la edición.
+3. En **Gestionar calendario**, descarga **Exportar ediciones** para guardar una copia con sus imágenes. Al importar una copia en la página pública, su contenido pasa a ser la versión compartida. La copia HTML abierta sin conexión guarda cambios en el navegador.
 
 En una ficha, **Copiar texto** prepara el pie de publicación y **Descargar imagen** o **Descargar lámina** guarda el arte mostrado. Las fichas de repost enlazan a la publicación de FLUX correspondiente. Añade el enlace real de LinkedIn a la ficha cuando esté publicado.
 
