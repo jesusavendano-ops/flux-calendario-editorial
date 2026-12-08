@@ -1,6 +1,6 @@
 # FLUX Ecosystems · Panamá, desde el mostrador
 
-Calendario editorial de LinkedIn para diciembre de 2026. Incluye 10 publicaciones de FLUX, tres textos de Jorge y dos reposts. El sitio funciona como un único archivo HTML, con las imágenes incorporadas.
+Calendario editorial de LinkedIn para diciembre de 2026. Programa tres publicaciones por semana, contando la página de FLUX y el perfil de Jorge. Hay 12 publicaciones programadas y tres piezas en reserva, que siguen disponibles en la galería. El sitio funciona como un único archivo HTML, con las imágenes incorporadas.
 
 ## Edición y publicación
 
@@ -14,7 +14,7 @@ La ficha del 18 lleva estado **Por validar** hasta confirmar el alcance y el per
 
 ## Dirección visual y fuentes
 
-La galería usa una franja de marca, fondos azules con ondas cian y turquesa, tipografía blanca y un énfasis amarillo. El banner de FLUX guio el rediseño. Los equipos P9 y M10 provienen de las fichas del fabricante entregadas con el encargo. Las pantallas dentro de las piezas son composiciones ilustrativas, y las piezas de proceso se basan en los flujos descritos por [FLUX para mayoristas](https://www.flux.pa/mayoristas).
+La galería usa una franja de marca, fondos azules con ondas cian y turquesa, tipografía blanca y un énfasis amarillo. El banner de FLUX guio el rediseño. Los equipos P9 y M10 provienen de las fichas del fabricante entregadas con el encargo. En los equipos se montaron capturas reales de Mi Flux compartidas por el equipo, con saldos e identificadores ocultos. Las capturas disponibles son verticales. En el M10 aparecen adaptadas al marco horizontal. Los gráficos de proceso se basan en los flujos descritos por [FLUX para mayoristas](https://www.flux.pa/mayoristas).
 
 Las cinco fotografías ilustrativas se generaron con la herramienta integrada de ChatGPT Image. Para cada escena se pidió una fotografía editorial horizontal 3:2 de un comercio de barrio de Ciudad de Panamá, con texturas naturales y acentos de la paleta FLUX, sin textos, marcas ni pies de foto. Las escenas fueron un mostrador con tarjeta, recibo y libreta; una mano con una tarjeta de transporte; un vendedor tomando un pedido; un espacio vacío en un anaquel; y un comercio al anochecer con la cortina a media altura.
 

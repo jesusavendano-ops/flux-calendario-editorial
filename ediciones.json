@@ -50,10 +50,11 @@
     "topic": "Operación",
     "format": "Imagen",
     "art": "estados",
-    "text": "«¿En qué va el pedido?» es una pregunta corta. Para contestarla, alguien puede tener que averiguar si el pedido ya se preparó, si salió en reparto o si llegó al comercio.\n\nEn FLUX, el comercio puede consultar esas etapas desde su POS en «Mis pedidos». Es una parte pequeña de la operación que importa cada vez que alguien está esperando mercancía.",
+    "text": "«¿En qué va el pedido?» es una pregunta corta. Para contestarla, alguien puede tener que averiguar si el pedido ya se preparó, si salió en reparto o si llegó al comercio.\n\nEn FLUX, el comercio puede consultar esas etapas desde su POS en «Tus pedidos». Es una parte pequeña de la operación que importa cada vez que alguien está esperando mercancía.",
     "status": "Borrador",
     "live": "",
-    "note": ""
+    "note": "",
+    "reserve": true
   },
   {
     "id": "flux-18",
@@ -81,7 +82,8 @@
     "text": "Imagina que el vendedor pasó el martes y el viernes ya falta uno de los productos que dejó. La siguiente visita tiene su fecha. El espacio en el anaquel ya está vacío.\n\nEntre esas dos fechas, el comercio puede consultar el catálogo del mayorista y hacer un pedido desde su POS. El mayorista mantiene su ruta de entrega. La tienda puede decidir qué pedir entre una visita y la siguiente.",
     "status": "Borrador",
     "live": "",
-    "note": ""
+    "note": "",
+    "reserve": true
   },
   {
     "id": "flux-23",
@@ -92,7 +94,7 @@
     "topic": "Operación",
     "format": "Imagen",
     "art": "pantallas",
-    "text": "En el celular del vendedor, el pedido acaba de quedar registrado. En la tienda, ese mismo pedido aparece en «Mis pedidos» del POS Flux.\n\nEs la misma operación vista por dos personas que necesitan cosas distintas. Una necesita dejar registrado lo que pidió el comercio. La otra, poder consultar qué pidió y en qué estado está.",
+    "text": "En el celular del vendedor, el pedido acaba de quedar registrado. En la tienda, ese mismo pedido aparece en «Tus pedidos» del POS Flux.\n\nEs la misma operación vista por dos personas que necesitan cosas distintas. Una necesita dejar registrado lo que pidió el comercio. La otra, poder consultar qué pidió y en qué estado está.",
     "status": "Borrador",
     "live": "",
     "note": ""
@@ -212,6 +214,7 @@
     "related": "",
     "status": "Borrador",
     "live": "",
-    "note": "Revisión de Jorge."
+    "note": "Revisión de Jorge.",
+    "reserve": true
   }
 ]
