@@ -14,12 +14,12 @@ La ficha del 18 lleva estado **Por validar** hasta confirmar el alcance y el per
 
 ## Dirección visual y fuentes
 
-La galería adapta las cinco composiciones entregadas por el equipo: foto superior con panel de texto, banda horizontal, tarjetas escalonadas, retrato con tarjetas y marco inclinado. Las láminas conservan el formato vertical u horizontal de su referencia y usan la tipografía del calendario y la paleta FLUX. En las piezas de producto se usan capturas reales de Mi Flux como apoyo de la fotografía, con saldos e identificadores ocultos.
+La galería alterna la foto con panel blanco sin marco exterior, fotografía a sangre, piezas de titular tipográfico, luz suave y tarjetas de contexto. Las láminas usan la tipografía del calendario y la paleta FLUX. En las piezas de producto se usan capturas reales de Mi Flux como apoyo de la fotografía, con saldos e identificadores ocultos.
 
 Las fotografías ilustrativas se generaron con la herramienta integrada de ChatGPT Image. Se conservan las cinco escenas originales, con un mostrador y sus objetos, una tarjeta de transporte, una visita comercial, un espacio en un anaquel y un comercio al anochecer. Para la revisión se pidieron nuevas fotografías horizontales de estilo editorial, con luz natural y acentos discretos de la marca. Las nuevas escenas muestran a una dueña en su comercio, una entrega en la puerta, la revisión de un pedido y una persona camino al transporte.
 
 ### Referentes revisados
 
-En **Propuestas** se comparan tres variantes de la misma portada: foto en marco azul, escena con tarjetas y marco inclinado.
+En **Propuestas** se comparan tres variantes de la misma portada: foto y panel blanco, fotografía a sangre y titular tipográfico.
 
 Los textos y el arte permanecen en revisión editorial dentro del calendario.
