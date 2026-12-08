@@ -14,12 +14,12 @@ La ficha del 18 lleva estado **Por validar** hasta confirmar el alcance y el per
 
 ## Dirección visual y fuentes
 
-La galería usa fotografías protagonistas, marcos editoriales y etiquetas de color puntual. Los azules, el turquesa y el amarillo vienen de la identidad de FLUX. En las piezas de producto se usan capturas reales de Mi Flux como apoyo de la fotografía, con saldos e identificadores ocultos. La serie de diciembre pone el foco en la gente del comercio.
+La galería adapta las cinco composiciones entregadas por el equipo: foto superior con panel de texto, banda horizontal, tarjetas escalonadas, retrato con tarjetas y marco inclinado. Las láminas conservan el formato vertical u horizontal de su referencia y usan la tipografía del calendario y la paleta FLUX. En las piezas de producto se usan capturas reales de Mi Flux como apoyo de la fotografía, con saldos e identificadores ocultos.
 
 Las fotografías ilustrativas se generaron con la herramienta integrada de ChatGPT Image. Se conservan las cinco escenas originales, con un mostrador y sus objetos, una tarjeta de transporte, una visita comercial, un espacio en un anaquel y un comercio al anochecer. Para la revisión se pidieron nuevas fotografías horizontales de estilo editorial, con luz natural y acentos discretos de la marca. Las nuevas escenas muestran a una dueña en su comercio, una entrega en la puerta, la revisión de un pedido y una persona camino al transporte.
 
 ### Referentes revisados
 
-Las referencias visuales entregadas por el equipo guiaron la jerarquía fotográfica, las tarjetas claras y los rótulos de contexto. La pestaña **Propuestas** permite comparar tres variantes con la misma portada: retrato y titular, escena con etiquetas y marco editorial.
+En **Propuestas** se comparan tres variantes de la misma portada: foto en marco azul, escena con tarjetas y marco inclinado.
 
 Los textos y el arte permanecen en revisión editorial dentro del calendario.
