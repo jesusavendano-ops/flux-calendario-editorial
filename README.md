@@ -14,8 +14,16 @@ La ficha del 18 lleva estado **Por validar** hasta confirmar el alcance y el per
 
 ## Dirección visual y fuentes
 
-Paleta y logotipo del manual de FLUX. Las pantallas del tomador de pedidos y del seguimiento son esquemas editoriales basados en los flujos descritos por [FLUX para mayoristas](https://www.flux.pa/mayoristas).
+La galería usa una franja de marca, fondos azules con ondas cian y turquesa, tipografía blanca y un énfasis amarillo. El banner de FLUX guio el rediseño. Los equipos P9 y M10 provienen de las fichas del fabricante entregadas con el encargo. Las pantallas dentro de las piezas son composiciones ilustrativas, y las piezas de proceso se basan en los flujos descritos por [FLUX para mayoristas](https://www.flux.pa/mayoristas).
 
 Las cinco fotografías ilustrativas se generaron con la herramienta integrada de ChatGPT Image. Para cada escena se pidió una fotografía editorial horizontal 3:2 de un comercio de barrio de Ciudad de Panamá, con texturas naturales y acentos de la paleta FLUX, sin textos, marcas ni pies de foto. Las escenas fueron un mostrador con tarjeta, recibo y libreta; una mano con una tarjeta de transporte; un vendedor tomando un pedido; un espacio vacío en un anaquel; y un comercio al anochecer con la cortina a media altura.
+
+### Referentes revisados
+
+- [Stripe Terminal](https://stripe.com/terminal) usa el equipo y su interfaz para explicar cómo se conectan el servicio presencial y el digital. En FLUX, esa decisión da lugar a las piezas con el P9 y el M10 como protagonistas.
+- [Square Register](https://squareup.com/us/en/hardware/register) presenta las pantallas según quien las usa. En FLUX, «Un pedido, dos pantallas» traslada esa idea al vendedor de ruta y al comercio.
+- [Mercado Pago Point Smart 2](https://www.mercadopago.com.mx/herramientas-para-vender/lectores-point/point-smart) concentra el foco en la terminal y repite colores de marca. En FLUX, el azul profundo, el cian y el amarillo cumplen ese papel.
+- Los [carruseles de Yokoy](https://dribbble.com/shots/22261171-LinkedIn-Carousels-for-Yokoy) y las [piezas de OrbixPay](https://www.behance.net/gallery/233448641/Social-media-design-and-carousel-for-orbix-pay-brand) muestran cómo mantener una serie reconocible con una idea visible por lámina y variaciones en la composición.
+- [Pinterest Business](https://business.pinterest.com/insights/5-tips-to-nail-your-holiday-content/) y [Pinterest Design](https://guide.pinterest.com/design/best-trifold-design/) sirvieron para explorar fotografía a sangre, módulos con un foco por bloque y composiciones de fondo claro. La pestaña **Propuestas** muestra tres portadas originales comparables.
 
 Los textos y el arte permanecen en revisión editorial dentro del calendario.
